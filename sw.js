@@ -1,12 +1,14 @@
-/* 英语词汇背诵与随机测评系统 V1.1 PWA —— Service Worker
+/* 英语词汇背诵与随机测评系统 V1.2 PWA —— Service Worker
    cache-first 离线缓存站点外壳；用户导出的 PDF/备份走 Blob/分享，不经过这里缓存。 */
 "use strict";
 
-var CACHE_NAME = "vocab-pwa-v1.1.0";
+var CACHE_NAME = "vocab-pwa-v1.2.0";
 var PRECACHE_URLS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
+  "./icons/icon.svg",
+  "./icons/icon.svg",
   "./icons/icon.svg"
 ];
 
