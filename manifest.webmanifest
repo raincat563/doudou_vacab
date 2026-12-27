@@ -1,7 +1,7 @@
 {
   "name": "英语词汇背诵与随机测评系统",
   "short_name": "词汇测评",
-  "description": "家长周末英语词汇出题、打印、拍照 AI 批改与重测，支持离线出题。",
+  "description": "家长周末英语词汇出题、打印、拍照 AI 批改（改判学习）与重测，支持离线出题。",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",
